@@ -1,5 +1,48 @@
 export const changelogEntries = [
   {
+    version: '1.1.0',
+    date: 'December 22, 2026',
+    type: 'feature',
+    changes: [
+      "Sign in with your email. Pro now belongs to your account, so there's no license key to keep.",
+      "Manage your subscription in Settings: see your plan and next payment, update your card or cancel.",
+      "New Trend column in Keywords: see at a glance where each keyword is heading.",
+      "Top Apps now shows which apps moved up or down.",
+      "Adding keywords and daily updates are more reliable, even on a weak connection.",
+      "A redesigned Settings.",
+      "Discover lists open faster.",
+      "Deleting an app no longer freezes AsoPeak.",
+      "General stability fixes.",
+    ],
+    sections: [
+      {
+        type: 'feature',
+        changes: [
+          "Sign in with your email. Pro now belongs to your account, so there's no license key to keep.",
+          "Manage your subscription in Settings: see your plan and next payment, update your card or cancel.",
+          "New Trend column in Keywords: see at a glance where each keyword is heading.",
+          "Top Apps now shows which apps moved up or down.",
+        ]
+      },
+      {
+        type: 'improvement',
+        changes: [
+          "Adding keywords and daily updates are more reliable, even on a weak connection.",
+          "A redesigned Settings.",
+          "Discover lists open faster.",
+        ]
+      },
+      {
+        type: 'fix',
+        changes: [
+          "Deleting an app no longer freezes AsoPeak.",
+          "General stability fixes.",
+        ]
+      },
+    ]
+  },
+
+  {
     version: '1.0.2',
     date: 'November 16, 2026',
     type: 'improvement',
