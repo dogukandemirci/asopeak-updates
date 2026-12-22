@@ -2,6 +2,12 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Version 1.1.0</title>
+      <pubDate>Tue, 22 Dec 2026 14:25:58 +0000</pubDate>
+      <sparkle:releaseNotesLink>https://dogukandemirci.github.io/asopeak-updates/release-notes/v1.1.0.html</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/dogukandemirci/asopeak-updates/releases/download/v1.1.0/AsoPeak.dmg" length="16211238" type="application/octet-stream" sparkle:edSignature="Aj+WLAjRg1cwK3ZJar6Y42sveZf5VG4qaXcd+cghasqtRgW/dvDBm+YSl5EZoupvpJB5iyKpx4xAinU5hrEzDw==" sparkle:version="16" sparkle:shortVersionString="1.1.0" />
+    </item>
+    <item>
       <title>Version 1.0.2</title>
       <pubDate>Mon, 16 Nov 2026 17:29:52 +0000</pubDate>
       <sparkle:releaseNotesLink>https://dogukandemirci.github.io/asopeak-updates/release-notes/v1.0.2.html</sparkle:releaseNotesLink>
