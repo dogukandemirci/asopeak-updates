@@ -27,7 +27,7 @@ export const changelogEntries = [
         ]
       },
       {
-        type: 'improvement',
+        type: 'fix',
         changes: [
           "Fixed an issue with store search.",
           "General stability fixes.",
