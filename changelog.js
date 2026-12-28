@@ -1,5 +1,42 @@
 export const changelogEntries = [
   {
+    version: '1.1.1',
+    date: 'December 28, 2026',
+    type: 'feature',
+    changes: [
+      "See which languages each store uses: point at the info icon next to a country in Keywords.",
+      "Adding and updating keywords is faster.",
+      "Signing in: if you mistype your email, change it right from the code screen.",
+      "App lists are easier to scan: every app now takes the same three lines.",
+      "Fixed an issue with store search.",
+      "General stability fixes.",
+    ],
+    sections: [
+      {
+        type: 'feature',
+        changes: [
+          "See which languages each store uses: point at the info icon next to a country in Keywords.",
+        ]
+      },
+      {
+        type: 'improvement',
+        changes: [
+          "Adding and updating keywords is faster.",
+          "Signing in: if you mistype your email, change it right from the code screen.",
+          "App lists are easier to scan: every app now takes the same three lines.",
+        ]
+      },
+      {
+        type: 'improvement',
+        changes: [
+          "Fixed an issue with store search.",
+          "General stability fixes.",
+        ]
+      },
+    ]
+  },
+
+  {
     version: '1.1.0',
     date: 'December 22, 2026',
     type: 'feature',
