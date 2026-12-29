@@ -1,5 +1,44 @@
 export const changelogEntries = [
   {
+    version: '1.2.0',
+    date: 'December 29, 2026',
+    type: 'feature',
+    changes: [
+      "Keyword Suggestions: see the keywords your app already ranks for, with popularity and difficulty. Add the ones you like in one go.",
+      "Suggestions work for any app you track, so you can spy on your competitors too.",
+      "Available in 7 countries for now: United States, United Kingdom, Canada, Australia, Germany, France and Japan. More are coming.",
+      "A new Account page: your plan, your limits and your subscription in one place.",
+      "Ratings: when an app is removed from a country's App Store, like X in China, your total no longer drops. The country stays in the list as \"Not available\".",
+      "Daily Report: if you haven't opened AsoPeak for a few weeks, the report now shows what changed since your last update.",
+      "General stability fixes.",
+    ],
+    sections: [
+      {
+        type: 'feature',
+        changes: [
+          "Keyword Suggestions: see the keywords your app already ranks for, with popularity and difficulty. Add the ones you like in one go.",
+          "Suggestions work for any app you track, so you can spy on your competitors too.",
+          "Available in 7 countries for now: United States, United Kingdom, Canada, Australia, Germany, France and Japan. More are coming.",
+        ]
+      },
+      {
+        type: 'improvement',
+        changes: [
+          "A new Account page: your plan, your limits and your subscription in one place.",
+          "Ratings: when an app is removed from a country's App Store, like X in China, your total no longer drops. The country stays in the list as \"Not available\".",
+          "Daily Report: if you haven't opened AsoPeak for a few weeks, the report now shows what changed since your last update.",
+        ]
+      },
+      {
+        type: 'fix',
+        changes: [
+          "General stability fixes.",
+        ]
+      },
+    ]
+  },
+
+  {
     version: '1.1.1',
     date: 'December 28, 2026',
     type: 'feature',
