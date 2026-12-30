@@ -1,5 +1,29 @@
 export const changelogEntries = [
   {
+    version: '1.2.1',
+    date: 'December 30, 2026',
+    type: 'feature',
+    changes: [
+      "Point at an app in Top Apps to see its suggested keywords, and add them to your own app.",
+      "Clearer popularity colors.",
+    ],
+    sections: [
+      {
+        type: 'feature',
+        changes: [
+          "Point at an app in Top Apps to see its suggested keywords, and add them to your own app.",
+        ]
+      },
+      {
+        type: 'improvement',
+        changes: [
+          "Clearer popularity colors.",
+        ]
+      },
+    ]
+  },
+
+  {
     version: '1.2.0',
     date: 'December 29, 2026',
     type: 'feature',
